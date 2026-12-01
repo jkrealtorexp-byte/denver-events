@@ -12,7 +12,7 @@
     html, body {
       background: #162a3d;
       font-family: 'Lato', sans-serif;
-      color: #ffffff;
+      color: #ccddee;
       min-height: 100vh;
     }
 
@@ -22,67 +22,51 @@
       padding: 24px 16px;
     }
 
-    /* Header */
-    .header {
-      text-align: center;
-      margin-bottom: 6px;
-    }
-    .header h1 {
-      font-size: 26px;
-      font-weight: 900;
-      color: #ffffff;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-    .header p {
-      font-size: 13px;
-      color: #8aabcc;
-      margin-top: 4px;
-    }
-
-    /* Date bar */
+    /* ── Date Bar ── */
     .date-bar {
       background: #f5821f;
-      color: #ffffff;
-      text-align: center;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      padding: 10px 0;
       border-radius: 4px;
-      margin: 16px 0 28px;
+      padding: 14px 20px;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+    .date-bar h1 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+    .date-bar h2 {
+      font-size: 26px;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 0.03em;
     }
 
-    /* Category header */
+    /* ── Category Header ── */
     .cat-header {
-      border-left: 5px solid #f5821f;
-      padding-left: 12px;
+      border-left: 4px solid #f5821f;
+      padding: 6px 0 6px 14px;
       margin: 32px 0 16px;
     }
-    .cat-header h2 {
-      font-size: 18px;
+    .cat-header h3 {
+      font-size: 17px;
       font-weight: 900;
-      color: #ffffff;
+      color: #fff;
       text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-    .cat-header p {
-      font-size: 11px;
-      color: #8aabcc;
-      margin-top: 2px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.08em;
     }
 
-    /* Grid */
+    /* ── Grid ── */
     .grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
     }
 
-    /* Event card */
+    /* ── Card ── */
     .card {
       background: #1a3349;
       border-radius: 4px;
@@ -91,293 +75,266 @@
       flex-direction: column;
       gap: 6px;
     }
-
-    .card .meta {
+    .card-meta {
       font-size: 10px;
       font-weight: 700;
-      color: #f5821f;
       text-transform: uppercase;
-      letter-spacing: 1px;
+      letter-spacing: 0.1em;
+      color: #f5821f;
     }
-
-    .card .title {
+    .card-title {
       font-size: 15px;
       font-weight: 700;
       color: #ffffff;
-      line-height: 1.3;
+      line-height: 1.35;
     }
-
-    .card .venue {
+    .card-venue {
       font-size: 12px;
       color: #8aabcc;
+      line-height: 1.4;
     }
-
-    .card .desc {
+    .card-desc {
       font-size: 11px;
       color: #ccddee;
       line-height: 1.5;
-      flex: 1;
+      flex-grow: 1;
     }
-
-    .card .cta {
+    .card-link {
       display: inline-block;
       margin-top: 8px;
       font-size: 11px;
       font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
       color: #f5821f;
       text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      border: 1px solid #f5821f;
-      border-radius: 3px;
-      padding: 5px 10px;
-      align-self: flex-start;
-      transition: background 0.2s, color 0.2s;
     }
-    .card .cta:hover {
-      background: #f5821f;
-      color: #fff;
-    }
+    .card-link:hover { text-decoration: underline; }
 
-    /* FREE badge */
-    .free-badge {
-      display: inline-block;
-      background: #f5821f;
-      color: #fff;
-      font-size: 9px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      padding: 2px 5px;
-      border-radius: 2px;
-      margin-left: 6px;
-      vertical-align: middle;
-    }
-
-    /* Bottom spacer */
+    /* ── Footer spacer ── */
     .spacer { height: 20px; }
 
-    /* Responsive */
+    /* ── Responsive ── */
     @media (max-width: 600px) {
       .grid { grid-template-columns: 1fr; }
-      .header h1 { font-size: 20px; }
+      .date-bar h2 { font-size: 20px; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
 
-    <div class="header">
+    <!-- Date Bar -->
+    <div class="date-bar">
       <h1>What's Happening in Denver This Weekend</h1>
-      <p>Denver Metro Family Guide — Thanksgiving Weekend 2026</p>
+      <h2>Dec 4–6, 2026</h2>
     </div>
 
-    <div class="date-bar">Nov 27–29, 2026</div>
-
-    <!-- ===================== FAMILY EVENTS ===================== -->
-    <div class="cat-header">
-      <h2>🎄 Family Events</h2>
-      <p>Holiday fun, lights & adventures for all ages</p>
-    </div>
+    <!-- ══════════════════════════════════════
+         FAMILY EVENTS
+    ══════════════════════════════════════ -->
+    <div class="cat-header"><h3>🎄 Family Events</h3></div>
     <div class="grid">
 
       <div class="card">
-        <div class="meta">FRI NOV 27 · 4:00–8:00 PM <span class="free-badge">FREE</span></div>
-        <div class="title">Grand Illumination 2026 — Denver Union Station</div>
-        <div class="venue">Denver Union Station · 1701 Wynkoop St, Denver</div>
-        <div class="desc">Kick off the holiday season with the lighting of a 40-foot Christmas tree (over 7,000 lights!), visits with Santa & Mrs. Claus, balloon artists, festive performances, and holiday characters. Tree lights up at 6:10 PM.</div>
-        <a class="cta" href="https://www.denverunionstation.com/experience/event-calendar/" target="_blank">Details →</a>
+        <div class="card-meta">Fri Dec 4 · 4:30–9 PM</div>
+        <div class="card-title">Blossoms of Light at Denver Botanic Gardens</div>
+        <div class="card-venue">Denver Botanic Gardens · York Street Campus</div>
+        <div class="card-desc">Walk through thousands of glittering light sculptures in a world-class garden setting. Advance booking strongly recommended. Tickets $19–$45.</div>
+        <a class="card-link" href="https://www.botanicgardens.org/events/blossoms-of-light" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">FRI NOV 27 · 5:00–8:00 PM <span class="free-badge">FREE</span></div>
-        <div class="title">Candlelight Walk — Downtown Littleton</div>
-        <div class="venue">Main Street, Downtown Littleton · 2450 W Main St</div>
-        <div class="desc">Littleton's beloved holiday tradition! Stroll Main Street for festive performers, holiday music, twinkling lights, a holiday parade, warm beverages, and reindeer visits. Free for the whole family.</div>
-        <a class="cta" href="https://visitdenver.com/things-to-do/fall-winter/festivals-events/thanksgiving-weekend/" target="_blank">Details →</a>
+        <div class="card-meta">Fri Dec 4 · 5–7 PM · $10</div>
+        <div class="card-title">Polar Party</div>
+        <div class="card-venue">Goodson Recreation Center · 6315 S. University Blvd., Centennial</div>
+        <div class="card-desc">Hot cocoa bar, cookie decorating, marshmallow igloo building, and more interactive winter fun for the whole family. Only $10!</div>
+        <a class="card-link" href="https://www.ssprd.org/News-And-Events/Post/20750" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · 11 AM–9 PM <span class="free-badge">FREE ENTRY</span></div>
-        <div class="title">Merry Market Denver 2026 — McGregor Square</div>
-        <div class="venue">McGregor Square · 1975 Blake St, Denver</div>
-        <div class="desc">A festive holiday shopping experience in the heart of downtown Denver with local vendors, ice skating, seasonal cheer, and special appearances from Santa Dinger. Perfect for families!</div>
-        <a class="cta" href="https://denver.kidsoutandabout.com/" target="_blank">Details →</a>
+        <div class="card-meta">Fri Dec 4 – Sat Dec 5 · FREE ENTRY</div>
+        <div class="card-title">Denver Christkindlmarket</div>
+        <div class="card-venue">Tivoli Quad, Auraria Campus · 1000 Larimer St.</div>
+        <div class="card-desc">Authentic German-style outdoor holiday market with handmade gifts, festive foods, mulled wine, and holiday entertainment. Free entry; Sat hours 11 AM–9 PM.</div>
+        <a class="card-link" href="https://www.christkindlmarket.com/denver" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · ALL DAY</div>
-        <div class="title">Larimer Lights — Larimer Square</div>
-        <div class="venue">Larimer Square · 1400 Larimer St, Denver</div>
-        <div class="desc">Immersive projection mapping, festive décor, visits from Santa, live holiday carolers, and seasonal treats from local restaurants and shops. Something new every weekend through Dec. 31!</div>
-        <a class="cta" href="https://visitdenver.com/blog/post/event-planning-guide/" target="_blank">Details →</a>
+        <div class="card-meta">Fri Dec 4 – Sun Dec 6 · FREE</div>
+        <div class="card-title">"It's a RiNo-ful Life" Winter Festival</div>
+        <div class="card-venue">RiNo ArtPark · 1900 35th St., Denver</div>
+        <div class="card-desc">Three-day neighborhood festival with a traffic cone tree and menorah lighting, local makers market, Santa fun run, and holiday cheer in Denver's coolest arts district.</div>
+        <a class="card-link" href="https://rinoartdistrict.org" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · 9:00 AM–5:00 PM</div>
-        <div class="title">Jurassic Quest — National Western Complex</div>
-        <div class="venue">National Western Complex · 4655 Humboldt St, Denver</div>
-        <div class="desc">Walk among life-sized animatronic dinosaurs, ride dino-themed attractions, and explore fossils. One of the largest and most realistic dinosaur events in the world — a huge hit with kids!</div>
-        <a class="cta" href="https://www.jurassicquest.com/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · 6–7 PM · FREE</div>
+        <div class="card-title">9NEWS Parade of Lights</div>
+        <div class="card-venue">Downtown Denver Streets</div>
+        <div class="card-desc">The 52nd annual parade features 40+ illuminated floats, giant helium balloons, marching bands, equestrian units, Major Waddles the Penguin, and Santa — free from the curb. Grandstand seats available from $32.</div>
+        <a class="card-link" href="https://www.downtowndenver.com/parade-of-lights" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27 – JAN 3 · OPENS NOV 27</div>
-        <div class="title">Elitch Holidays — Elitch Gardens</div>
-        <div class="venue">Elitch Gardens Theme & Water Park · Denver</div>
-        <div class="desc">The holiday season comes alive with larger-than-life displays, immersive light experiences, holiday characters, and festive entertainment for the whole family. Opens Black Friday!</div>
-        <a class="cta" href="https://www.elitchgardens.com/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · 10 AM–4 PM · FREE</div>
+        <div class="card-title">Winterfest at Center for the Arts Evergreen</div>
+        <div class="card-venue">Center for the Arts Evergreen · 31880 Rocky Village Dr., Evergreen</div>
+        <div class="card-desc">Local artisan booths, hot cocoa bar, kids' craft station, and live music at this beloved community arts festival in the foothills. Free admission for all.</div>
+        <a class="card-link" href="https://www.evergreenarts.org" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27 – JAN 3 · NIGHTLY</div>
-        <div class="title">Hudson Holidays — Hudson Gardens</div>
-        <div class="venue">Hudson Gardens · 6115 S Santa Fe Dr, Littleton</div>
-        <div class="desc">An enchanted forest of towering trees draped in thousands of colorful lights, a grove of dancing Christmas trees, giant snowmen, the holiday light tunnel, and glowing reindeer.</div>
-        <a class="cta" href="https://www.hudsongardens.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · 5–8 PM · FREE</div>
+        <div class="card-title">Free Horse-Drawn Carriage Rides</div>
+        <div class="card-venue">Cherry Creek North · Second Ave., East of Fillmore</div>
+        <div class="card-desc">Hop aboard a free holiday carriage ride through Cherry Creek North. First-come, first-served. A magical family tradition before or after holiday shopping.</div>
+        <a class="card-link" href="https://www.cherrycreeknorth.com" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 23 – JAN 3 · NIGHTLY</div>
-        <div class="title">Zoo Lights — Denver Zoo</div>
-        <div class="venue">Denver Zoo · 2300 Steele St (City Park), Denver</div>
-        <div class="desc">One of Denver's most beloved holiday family traditions, the Zoo transforms into a glittering winter wonderland with millions of lights and live animals all weekend long.</div>
-        <a class="cta" href="https://denverzoo.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · FREE</div>
+        <div class="card-title">Free Photos with Santa</div>
+        <div class="card-venue">ARC Pecos Thrift Store · 1405 Cortez St., Denver</div>
+        <div class="card-desc">Bring the kids for complimentary photos with Santa Claus. No purchase necessary — just drop in and make holiday memories at this free community event.</div>
+        <a class="card-link" href="https://www.arcthrift.com/stores" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 28 · 11:00 AM <span class="free-badge">FREE ENTRY</span></div>
-        <div class="title">Western Wonderland Opening Day — National Western Center</div>
-        <div class="venue">National Western Center · 5185 National Western Dr, Denver</div>
-        <div class="desc">Grand opening of Western Wonderland! Free admission with some activities ticketed. Fun for the whole family with a Western holiday theme. Hours: 11 a.m.–9 p.m. Parking $15.</div>
-        <a class="cta" href="https://nationalwesterncenter.com/" target="_blank">Details →</a>
+        <div class="card-meta">Sun Dec 6 · 10 AM–1 PM · $25–$35</div>
+        <div class="card-title">Latkes &amp; Lights (and Sufganiyot!)</div>
+        <div class="card-venue">JCC Denver · 350 S. Dahlia St., Denver</div>
+        <div class="card-desc">Hanukkah pajama celebration featuring the annual latke competition with top Denver restaurants, bounce house, children's light room, and a sufganiyot donut sampling contest. Fun for all ages!</div>
+        <a class="card-link" href="https://www.jccdenver.org" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">SUN NOV 29 · 11 AM–5 PM <span class="free-badge">FREE</span></div>
-        <div class="title">Urban Holiday Market — Denver Union Station</div>
-        <div class="venue">Denver Union Station · 1701 Wynkoop St, Denver</div>
-        <div class="desc">Browse local artisan and maker vendors for unique holiday gifts at this free Sunday market inside beautiful Denver Union Station. Great way to wrap up the long holiday weekend!</div>
-        <a class="cta" href="https://www.denverunionstation.com/" target="_blank">Details →</a>
+        <div class="card-meta">Sun Dec 6 · 9 AM · FREE</div>
+        <div class="card-title">Rudolph Ramble 5K</div>
+        <div class="card-venue">City Park · Denver, CO</div>
+        <div class="card-desc">Help Santa find Rudolph! Join the Search &amp; Rescue Team on this festive 5K run/walk through City Park. Grab your running shoes and save Christmas — a family favorite for all ages and fitness levels.</div>
+        <a class="card-link" href="https://denver.kidsoutandabout.com" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 20 – JAN 10 · NIGHTLY</div>
-        <div class="title">Blossoms of Light — Denver Botanic Gardens</div>
-        <div class="venue">Denver Botanic Gardens · 1007 York St, Denver</div>
-        <div class="desc">Walk through the iconic gardens illuminated by over 1 million sparkling lights in this beloved 25+ year holiday tradition. Spectacular for families and date nights alike. Ticketed event.</div>
-        <a class="cta" href="https://www.botanicgardens.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sun Dec 6 · 9 AM–Noon · $25.98–$48.28</div>
+        <div class="card-title">Candy Cane Course</div>
+        <div class="card-venue">Westfield Village Park · 11550 Wolff St., Westminster</div>
+        <div class="card-desc">Choose your distance for this festive, family-friendly race featuring treats at the finish line. A sweet way to kick off Sunday morning — kids and adults welcome!</div>
+        <a class="card-link" href="https://runsignup.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 18 – FEB 26 · DAILY</div>
-        <div class="title">Snow Days — Children's Museum of Denver</div>
-        <div class="venue">Children's Museum of Denver · 2121 Children's Museum Dr</div>
-        <div class="desc">Glide on the ice rink, sled on real snow, see dog sleds, vintage snowmobiles, and cozy up by the fire. Included with museum admission — quintessential Colorado winter fun for the whole family!</div>
-        <a class="cta" href="https://www.mychildsmuseum.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Fri Dec 4 – Sun Dec 6 · FREE</div>
+        <div class="card-title">Denver Potters Association Winter Show &amp; Sale</div>
+        <div class="card-venue">Sixth Avenue United Church · Congress Park, Denver</div>
+        <div class="card-desc">Browse ceramics, pottery, and handmade artwork from local Denver artists. Free admission. Fri 10 AM–7 PM · Sat 9 AM–6 PM · Sun 11 AM–3 PM. Perfect for unique holiday gift shopping.</div>
+        <a class="card-link" href="https://www.westword.com" target="_blank">Details →</a>
       </div>
 
-    </div>
+    </div><!-- /grid -->
 
-    <!-- ===================== SPORTS ===================== -->
-    <div class="cat-header">
-      <h2>🏈 Sports</h2>
-      <p>Denver pro & college sports action this weekend</p>
-    </div>
+
+    <!-- ══════════════════════════════════════
+         SPORTS
+    ══════════════════════════════════════ -->
+    <div class="cat-header"><h3>🏒 Sports</h3></div>
     <div class="grid">
 
       <div class="card">
-        <div class="meta">FRI NOV 27 · 3:00 PM MT</div>
-        <div class="title">Broncos at Pittsburgh Steelers — Black Friday NFL</div>
-        <div class="venue">Acrisure Stadium · Pittsburgh, PA (Away Game — Watch on TV)</div>
-        <div class="desc">Your 7-2 Denver Broncos take on the 6-3 Pittsburgh Steelers in a marquee Black Friday NFL matchup. Broncos favored by 1.5. Gather the family and watch from home — a great Thanksgiving weekend tradition!</div>
-        <a class="cta" href="https://www.denverbroncos.com/" target="_blank">Details →</a>
+        <div class="card-meta">Fri Dec 4 · 7:00 PM</div>
+        <div class="card-title">DU Pioneers Hockey vs. North Dakota Fighting Hawks</div>
+        <div class="card-venue">Magness Arena · 2201 E. Asbury Ave., Denver</div>
+        <div class="card-desc">NCHC college hockey action as the ranked Denver Pioneers host North Dakota. TV: Altitude / NCHC.tv / TSN 2. Tickets from $54 — a thrilling, affordable alternative to pro sports.</div>
+        <a class="card-link" href="https://denverpioneers.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">THU NOV 27 · 7:00 PM MT</div>
-        <div class="title">Colorado Avalanche — Check Home Schedule</div>
-        <div class="venue">Ball Arena · 1000 Chopper Circle, Denver</div>
-        <div class="desc">The Colorado Avalanche are in action this holiday weekend! Check the latest Avs schedule for home games at Ball Arena. Hockey is a fantastic family outing in Denver — book tickets early.</div>
-        <a class="cta" href="https://www.nhl.com/avalanche/schedule" target="_blank">Schedule →</a>
+        <div class="card-meta">Sat Dec 5 · 6:00 PM</div>
+        <div class="card-title">DU Pioneers Hockey vs. North Dakota — Night 2</div>
+        <div class="card-venue">Magness Arena · 2201 E. Asbury Ave., Denver</div>
+        <div class="card-desc">Second game of the NCHC weekend series between the Denver Pioneers and North Dakota Fighting Hawks. Great college atmosphere, easy parking, family-friendly venue.</div>
+        <a class="card-link" href="https://denverpioneers.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27 & 28 · 4:00 PM MT</div>
-        <div class="title">DU Pioneers Ice Hockey at Boston University</div>
-        <div class="venue">Agganis Arena · Boston, MA (Stream on ESPN+)</div>
-        <div class="desc">#3-ranked DU Pioneers men's ice hockey plays a home-and-home series at Boston University on both Fri. Nov. 27 and Sat. Nov. 28, both at 4 p.m. MT. Stream live on ESPN+.</div>
-        <a class="cta" href="https://denverpioneers.com/" target="_blank">Watch Live →</a>
+        <div class="card-meta">Fri Dec 4 – Sun Dec 6</div>
+        <div class="card-title">CAN/AM Hockey Youth Challenge Cup</div>
+        <div class="card-venue">Blue Sports Stable · Superior, CO</div>
+        <div class="card-desc">Premier youth hockey tournament for boys ages 9U–14U across AAA, AA, and A divisions. Great spectator event for hockey families — tournament HQ in the lobby of Blue Sports Stable.</div>
+        <a class="card-link" href="https://www.canamhockey.com" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27 & 29 · ON THE ROAD</div>
-        <div class="title">Denver Nuggets — Road Trip Weekend</div>
-        <div class="venue">@ Utah (Nov 27) · @ Toronto (Nov 29) — Watch on Altitude</div>
-        <div class="desc">Nikola Jokić and the Nuggets are road warriors this weekend, visiting Utah on Friday and Toronto on Sunday. Catch both games on Altitude TV — great family viewing from your couch!</div>
-        <a class="cta" href="https://www.nba.com/nuggets/schedule" target="_blank">Schedule →</a>
+        <div class="card-meta">Fri Dec 4 · Time TBA</div>
+        <div class="card-title">Denver Nuggets (If Necessary — Playoff/Special Game)</div>
+        <div class="card-venue">Ball Arena · 1000 Chopper Circle, Denver</div>
+        <div class="card-desc">A potential Nuggets home game is listed at Ball Arena on December 4. Check the official schedule for confirmation. Tickets from $103, limited availability — grab them fast if confirmed!</div>
+        <a class="card-link" href="https://www.nba.com/nuggets/schedule" target="_blank">Details &amp; Tickets →</a>
       </div>
 
-    </div>
+    </div><!-- /grid -->
 
-    <!-- ===================== CONCERTS & PERFORMING ARTS ===================== -->
-    <div class="cat-header">
-      <h2>🎭 Concerts & Performing Arts</h2>
-      <p>Broadway, ballet, symphony & live music</p>
-    </div>
+
+    <!-- ══════════════════════════════════════
+         CONCERTS & PERFORMANCES
+    ══════════════════════════════════════ -->
+    <div class="cat-header"><h3>🎵 Concerts &amp; Performances</h3></div>
     <div class="grid">
 
       <div class="card">
-        <div class="meta">NOV 27–29 · VARIOUS TIMES</div>
-        <div class="title">Waitress — Broadway Touring Musical</div>
-        <div class="venue">Buell Theatre · Denver Performing Arts Complex</div>
-        <div class="desc">Meet Jenna, a waitress and expert pie-maker who dreams of escaping her small town. This beloved Broadway musical is funny, heartfelt, and perfect for teens and adults. Runs all three days!</div>
-        <a class="cta" href="https://www.denvercenter.org/tickets-events/" target="_blank">Tickets →</a>
+        <div class="card-meta">Fri Dec 4 · 8:00 PM</div>
+        <div class="card-title">Boogie T's 360° Spectacula</div>
+        <div class="card-venue">The Mission Ballroom · Denver</div>
+        <div class="card-desc">An immersive electronic music experience from bass artist Boogie T in one of Denver's premier concert venues. General Admission pricing, secondary listings from ~$37. Great end-of-week show!</div>
+        <a class="card-link" href="https://www.missionballroom.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · VARIOUS TIMES</div>
-        <div class="title">A Christmas Carol — DCPA</div>
-        <div class="venue">Wolf Theatre · Denver Performing Arts Complex</div>
-        <div class="desc">Essential to Denver's holiday season, this joyous and opulent musical adaptation for the whole family traces Ebenezer Scrooge's triumphant overnight journey to redemption. All three days!</div>
-        <a class="cta" href="https://www.denvercenter.org/tickets-events/" target="_blank">Tickets →</a>
+        <div class="card-meta">Fri Dec 4 · 9:00 PM</div>
+        <div class="card-title">Jai Wolf</div>
+        <div class="card-venue">Ogden Theatre · Denver</div>
+        <div class="card-desc">Electronic indie-dance producer Jai Wolf takes the Ogden Theatre stage. Known for dreamy synth soundscapes, this is a great late-night Friday show. Tickets from ~$54.</div>
+        <a class="card-link" href="https://www.ogdentheatre.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · VARIOUS TIMES</div>
-        <div class="title">Don't Let the Pigeon Drive the Bus! The Musical!</div>
-        <div class="venue">Denver Center for the Performing Arts</div>
-        <div class="desc">Based on Mo Willems' beloved children's book series, this high-energy, silly musical is perfect for the littlest theatergoers. Playing all three days of Thanksgiving weekend — a must for families with young kids!</div>
-        <a class="cta" href="https://www.denvercenter.org/tickets-events/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · 8:00 PM · FREE</div>
+        <div class="card-title">Krampusnacht Parade + Celebration</div>
+        <div class="card-venue">Bierstadt Lagerhaus &amp; RiNo Venues · Denver</div>
+        <div class="card-desc">The old alpine legend comes alive in RiNo as Krampus parades from door to door through the neighborhood. Free, festive, and wonderfully weird — a Denver December tradition.</div>
+        <a class="card-link" href="https://visitdenver.com" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">SAT NOV 28 · EVENING</div>
-        <div class="title">NUTCRACKER! Magical Christmas Ballet</div>
-        <div class="venue">Paramount Theatre · 1621 Glenarm Pl, Denver</div>
-        <div class="desc">The annual Nutcracker returns to delight audiences of all ages with this timeless tradition — mischievous dancing mice, sweet Sugar Plums, and a symphony of swirling snowflakes. A true holiday magic experience!</div>
-        <a class="cta" href="https://www.paramountdenver.com/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · All Day</div>
+        <div class="card-title">Decibel Metal &amp; Beer Festival</div>
+        <div class="card-venue">Fillmore Auditorium · Denver</div>
+        <div class="card-desc">Decibel Magazine's nationally touring metal festival takes over the Fillmore for two days (Dec 4–5), pairing top-tier touring metal acts with craft beer tastings. For the headbangers in the family!</div>
+        <a class="card-link" href="https://www.fillmoreauditorium.org" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 27–29 · EVENINGS</div>
-        <div class="title">Home Alone in Concert — Colorado Symphony</div>
-        <div class="venue">Boettcher Concert Hall · Denver Performing Arts Complex</div>
-        <div class="desc">A true holiday favorite! John Williams' charming score performed live by the Colorado Symphony while the classic film plays on screen. Pure holiday magic for the whole family — book early!</div>
-        <a class="cta" href="https://coloradosymphony.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sat Dec 5 · 7:00 PM · FREE</div>
+        <div class="card-title">Mile High Holiday Drone Show</div>
+        <div class="card-venue">Downtown Denver · Tivoli Quad, Auraria Campus</div>
+        <div class="card-desc">400 drones light up the Denver sky nightly with breathtaking holiday-themed animations — from Santa and reindeer to iconic Denver landmarks. Free to watch, 7–7:15 PM nightly through Dec 31.</div>
+        <a class="card-link" href="https://visitdenver.com" target="_blank">Details →</a>
       </div>
 
       <div class="card">
-        <div class="meta">NOV 29 · EVENING</div>
-        <div class="title">Suzy Bogguss: Swingin' Little Christmas</div>
-        <div class="venue">Lone Tree Arts Center · 10075 Commons St, Lone Tree</div>
-        <div class="desc">A joyous, festive evening of traditional holiday songs, spontaneity, and big country charm. Suzy Bogguss brings her beloved Christmas show to the South Denver suburbs — a perfect Sunday night out.</div>
-        <a class="cta" href="https://www.lonetreeartscenter.org/" target="_blank">Tickets →</a>
+        <div class="card-meta">Sun Dec 6 · Evening</div>
+        <div class="card-title">Home Free: Coming Home For The Holidays</div>
+        <div class="card-venue">Paramount Theatre · 1621 Glenarm Pl., Denver</div>
+        <div class="card-desc">The weekend's most family-accessible concert — acclaimed a cappella country vocal group Home Free brings their beloved holiday show to the historic Paramount Theatre. A perfect Sunday night out.</div>
+        <a class="card-link" href="https://www.paramountdenver.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
-    </div>
+    </div><!-- /grid -->
 
     <div class="spacer"></div>
-  </div>
+
+  </div><!-- /wrap -->
 </body>
 </html>
 ```
