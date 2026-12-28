@@ -10,275 +10,273 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     html, body {
       background: #162a3d;
       font-family: 'Lato', sans-serif;
       color: #ffffff;
-      min-height: 100vh;
     }
-
     .wrap {
       max-width: 960px;
       margin: 0 auto;
-      padding: 0 16px;
+      padding: 24px 16px;
     }
-
-    /* ── Header ── */
+    /* Header */
     .site-header {
-      background: #0f1f2e;
-      padding: 20px 0 16px;
       text-align: center;
-      border-bottom: 3px solid #f5821f;
+      padding-bottom: 20px;
     }
-
     .site-header h1 {
-      font-size: 22px;
+      font-size: 26px;
       font-weight: 900;
-      letter-spacing: .5px;
       color: #ffffff;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
     }
-
-    /* ── Date Bar ── */
     .date-bar {
+      display: inline-block;
       background: #f5821f;
-      text-align: center;
-      padding: 10px 16px;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
       color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 8px 24px;
+      border-radius: 3px;
+      margin-top: 10px;
     }
-
-    /* ── Category Header ── */
-    .cat-header {
-      border-left: 5px solid #f5821f;
-      padding: 6px 0 6px 14px;
+    /* Category header */
+    .category-header {
+      border-left: 4px solid #f5821f;
+      padding-left: 12px;
       margin: 32px 0 16px;
-      font-size: 13px;
+    }
+    .category-header h2 {
+      font-size: 18px;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 2px;
-      color: #f5821f;
+      letter-spacing: 1px;
+      color: #ffffff;
     }
-
-    /* ── Grid ── */
+    /* Grid */
     .card-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      gap: 16px;
     }
-
-    /* ── Card ── */
+    /* Card */
     .card {
       background: #1a3349;
       border-radius: 4px;
       padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
     }
-
     .card-meta {
+      color: #f5821f;
       font-size: 10px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 1.4px;
-      color: #f5821f;
+      letter-spacing: 1.2px;
+      margin-bottom: 6px;
     }
-
     .card-title {
+      color: #ffffff;
       font-size: 15px;
       font-weight: 700;
-      color: #ffffff;
+      margin-bottom: 5px;
       line-height: 1.3;
     }
-
     .card-venue {
-      font-size: 12px;
       color: #8aabcc;
-      line-height: 1.4;
+      font-size: 12px;
+      margin-bottom: 6px;
     }
-
     .card-desc {
-      font-size: 11px;
       color: #ccddee;
+      font-size: 11px;
       line-height: 1.5;
-      flex: 1;
+      margin-bottom: 10px;
     }
-
     .card-link {
-      display: inline-block;
-      margin-top: 8px;
+      color: #f5821f;
       font-size: 11px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #f5821f;
       text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
     }
-
     .card-link:hover { text-decoration: underline; }
-
-    /* ── Spacer ── */
+    /* Spacer */
     .bottom-spacer { height: 20px; }
-
-    /* ── Responsive ── */
+    /* Responsive */
     @media (max-width: 600px) {
       .card-grid { grid-template-columns: 1fr; }
-      .site-header h1 { font-size: 17px; }
+      .site-header h1 { font-size: 20px; }
     }
   </style>
 </head>
 <body>
-
-  <div class="site-header">
-    <div class="wrap">
-      <h1>What's Happening in Denver This Weekend</h1>
-    </div>
-  </div>
-
-  <div class="date-bar">Dec 25 – 27, 2026</div>
-
   <div class="wrap">
 
-    <!-- ═══════════════════════════════════════
-         SPORTS
-    ═══════════════════════════════════════ -->
-    <div class="cat-header">🏈 Sports</div>
+    <!-- Header -->
+    <div class="site-header">
+      <h1>What's Happening in Denver This Weekend</h1>
+      <div class="date-bar">Jan 1–3, 2027</div>
+    </div>
+
+    <!-- ===================== FAMILY EVENTS ===================== -->
+    <div class="category-header">
+      <h2>🎉 Family Events</h2>
+    </div>
     <div class="card-grid">
 
       <div class="card">
-        <div class="card-meta">Thu Dec 25 · 2:30 PM</div>
-        <div class="card-title">Denver Broncos vs. Buffalo Bills</div>
-        <div class="card-venue">Empower Field at Mile High · 1701 Bryant St, Denver</div>
-        <div class="card-desc">A special NFL Christmas Day showdown as the Broncos host the Bills at Mile High. One of the most anticipated matchups of the season — grab the kids and cheer on the orange and blue!</div>
-        <a class="card-link" href="https://www.denverbroncos.com/tickets" target="_blank" rel="noopener">Details &amp; Tickets →</a>
+        <div class="card-meta">Fri Jan 1 · 10am–Noon · Paid</div>
+        <div class="card-title">First Day 5K at Chatfield State Park</div>
+        <div class="card-venue">Chatfield State Park, Littleton, CO</div>
+        <div class="card-desc">Kick off 2027 on the right foot! Chatfield puts a fun twist on the traditional First Day Hike with a family-friendly 5K run and walk to start the new year strong.</div>
+        <a class="card-link" href="https://cpw.state.co.us" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="card-meta">Sat Dec 27 · TBD</div>
-        <div class="card-title">Denver Nuggets vs. Indiana Pacers</div>
-        <div class="card-venue">Ball Arena · 1000 Chopper Cir, Denver</div>
-        <div class="card-desc">Nikola Jokić and the Nuggets return home to host the Indiana Pacers in an exciting post-Christmas NBA matchup. Fast-paced action the whole family will enjoy.</div>
-        <a class="card-link" href="https://www.nba.com/nuggets/tickets" target="_blank" rel="noopener">Details &amp; Tickets →</a>
+        <div class="card-meta">Jan 1–3 · 9am–9pm · Ticketed</div>
+        <div class="card-title">ICE! Featuring Disney's The Nightmare Before Christmas</div>
+        <div class="card-venue">Gaylord Rockies Resort &amp; Convention Center, Aurora, CO</div>
+        <div class="card-desc">Walk through 2 million pounds of hand-carved ice sculptures themed after Tim Burton's beloved Disney classic. Plus: Build-A-Bear, Elf Training Academy &amp; Nutmeg's Character Breakfast on-site all weekend.</div>
+        <a class="card-link" href="https://www.marriott.com/en-us/hotels/dengr-gaylord-rockies-resort-and-convention-center" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Jan 1–3 · 9am–9pm · FREE Entry</div>
+        <div class="card-title">Santa's Factory at Little Man Ice Cream</div>
+        <div class="card-venue">Little Man Ice Cream Factory, Denver, CO</div>
+        <div class="card-desc">Celebrate the 5th year of Santa's Factory with seasonal ice cream flavors, festive décor, visits with Santa, live music, and holiday fun for the whole family. Final weekend!</div>
+        <a class="card-link" href="https://www.littlemanicecream.com" target="_blank">Details →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Jan 2–3 · Daily Hours · Ticketed</div>
+        <div class="card-title">Snow Days at Children's Museum of Denver</div>
+        <div class="card-venue">Children's Museum of Denver at Marsico Campus, Denver, CO</div>
+        <div class="card-desc">Glide on the rink, sled on REAL snow, sip hot cocoa by a cozy fire, and make winter memories at Denver's most beloved family museum. Runs through January 31.</div>
+        <a class="card-link" href="https://www.mychildsmuseum.org" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Through Jan 3 · 5–8:30pm · Ticketed</div>
+        <div class="card-title">Trail of Lights at Chatfield Farms</div>
+        <div class="card-venue">Denver Botanic Gardens at Chatfield Farms, Littleton, CO</div>
+        <div class="card-desc">Stroll through a twinkling wonderland of holiday lights at Chatfield Farms for the final nights of this beloved annual tradition. Bundle up and bring the family!</div>
+        <a class="card-link" href="https://www.botanicgardens.org" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Through Jan 3 · Select Evenings · Ticketed</div>
+        <div class="card-title">Zoo Lights at Denver Zoo</div>
+        <div class="card-venue">Denver Zoo Conservation Alliance, Denver, CO</div>
+        <div class="card-desc">Over 3 million lights transform all 80 acres of Denver Zoo into Colorado's wildest winter wonderland. Don't miss the final nights of this 30+ year holiday tradition!</div>
+        <a class="card-link" href="https://www.denverzoo.org" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Through Jan 3 · Evenings · Ticketed</div>
+        <div class="card-title">Joseph &amp; the Amazing Technicolor Dreamcoat</div>
+        <div class="card-venue">Arvada Center for the Arts &amp; Humanities, Arvada, CO</div>
+        <div class="card-desc">The beloved musical retelling of the biblical story of Joseph comes to its final weekend on the Arvada Center's Main Stage. Perfect for kids and adults alike!</div>
+        <a class="card-link" href="https://www.arvadacenter.org" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Sat Jan 2 · FREE · Skate Rental Discount</div>
+        <div class="card-title">Pajamas on Ice — Themed Skate Night</div>
+        <div class="card-venue">Downtown Denver Ice Skating Venue, Denver, CO</div>
+        <div class="card-desc">Put on your coziest PJs and hit the ice! This free-to-attend themed skate night gives guests who dress for the theme a 50% discount on skate rental. Family fun guaranteed.</div>
+        <a class="card-link" href="https://jeremykanehomes.com/this-weekend-in-denver" target="_blank">Details →</a>
       </div>
 
     </div><!-- /card-grid -->
 
-
-    <!-- ═══════════════════════════════════════
-         FAMILY EVENTS
-    ═══════════════════════════════════════ -->
-    <div class="cat-header">👨‍👩‍👧 Family Events</div>
+    <!-- ===================== SPORTS ===================== -->
+    <div class="category-header">
+      <h2>🏒 Sports</h2>
+    </div>
     <div class="card-grid">
 
       <div class="card">
-        <div class="card-meta">Dec 25–27 · Multiple Shows</div>
-        <div class="card-title">A Christmas Carol — DCPA Musical</div>
-        <div class="card-venue">Wolf Theatre, Denver Performing Arts Complex · 1101 13th St, Denver</div>
-        <div class="card-desc">The Denver Center's beloved musical adaptation of Dickens' classic runs through Dec. 27. Joyful, opulent, and perfect for the whole family. Recommended ages 6+. Tickets $41–$195.</div>
-        <a class="card-link" href="https://www.denvercenter.org/tickets-events" target="_blank" rel="noopener">Details &amp; Tickets →</a>
+        <div class="card-meta">Fri Jan 1 · 7:00pm · Ticketed</div>
+        <div class="card-title">Colorado Mammoth vs. Georgia Swarm (NLL Lacrosse)</div>
+        <div class="card-venue">Ball Arena, 1000 Chopper Circle, Denver, CO</div>
+        <div class="card-desc">Ring in 2027 with the Mammoth's National Lacrosse League season opener! High-energy, fast-paced indoor lacrosse the whole family will love. Tickets from ~$33.</div>
+        <a class="card-link" href="https://www.coloradomammoth.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="card-meta">Dec 26 (1–6:30 PM) · Dec 27 (1 PM)</div>
-        <div class="card-title">The Nutcracker — Colorado Ballet</div>
-        <div class="card-venue">Ellie Caulkins Opera House · 1385 Curtis St, Denver</div>
-        <div class="card-desc">Colorado Ballet's enchanting Nutcracker returns with dancing mice, Sugar Plum fairies, and swirling snowflakes. A timeless holiday tradition for all ages. Tickets from $40, ages 5+.</div>
-        <a class="card-link" href="https://www.coloradoballet.org" target="_blank" rel="noopener">Details &amp; Tickets →</a>
+        <div class="card-meta">Sat Jan 2 · 3:00pm · Ticketed</div>
+        <div class="card-title">Denver Nuggets vs. New York Knicks (NBA)</div>
+        <div class="card-venue">Ball Arena, 1000 Chopper Circle, Denver, CO</div>
+        <div class="card-desc">Watch the defending champs take on the New York Knicks in an marquee Saturday afternoon NBA matchup. Grab the family and cheer on Nikola Jokić and the Nuggets!</div>
+        <a class="card-link" href="https://www.nba.com/nuggets" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="card-meta">Dec 22–27 · 7:30 PM</div>
-        <div class="card-title">Elf the Musical</div>
-        <div class="card-venue">Buell Theatre, Denver Performing Arts Complex · 1350 Curtis St, Denver</div>
-        <div class="card-desc">Inspired by the beloved film, this hilarious and heartwarming stage show follows Buddy the Elf on his quest to spread Christmas cheer. Great for the entire family!</div>
-        <a class="card-link" href="https://www.denvercenter.org/tickets-events" target="_blank" rel="noopener">Details &amp; Tickets →</a>
+        <div class="card-meta">Sun Jan 3 · 3:00pm · Ticketed</div>
+        <div class="card-title">Denver Nuggets vs. Detroit Pistons (NBA)</div>
+        <div class="card-venue">Ball Arena, 1000 Chopper Circle, Denver, CO</div>
+        <div class="card-desc">Back-to-back home games! The Nuggets host Detroit on Sunday afternoon for a great way to wrap up the New Year's holiday weekend with the whole family.</div>
+        <a class="card-link" href="https://www.nba.com/nuggets" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="card-meta">Nov 25–Dec 27 · Various Times</div>
-        <div class="card-title">It's a Wonderful Life: A Live Radio Play</div>
-        <div class="card-venue">Miners Alley Performing Arts Center · 1224 Washington Ave, Golden</div>
-        <div class="card-desc">Step inside a 1940s radio studio as a talented ensemble brings Frank Capra's classic to life as a thrilling live broadcast. A holiday favorite that returns by popular demand. Tickets from $30.</div>
-        <a class="card-link" href="https://www.minersalley.com" target="_blank" rel="noopener">Details &amp; Tickets →</a>
-      </div>
-
-      <div class="card">
-        <div class="card-meta">Dec 26–27 · 5:00 PM · FREE</div>
-        <div class="card-title">Christmas in Color at Red Rocks</div>
-        <div class="card-venue">Red Rocks Amphitheatre · 18300 W Alameda Pkwy, Morrison</div>
-        <div class="card-desc">Drive or walk through one of Denver's most iconic venues glowing with millions of dazzling holiday lights. A breathtaking Christmas light experience set against the famous red rock formations.</div>
-        <a class="card-link" href="https://www.redrocksonline.com/events" target="_blank" rel="noopener">Details &amp; Tickets →</a>
-      </div>
-
-      <div class="card">
-        <div class="card-meta">Through Dec 27 · FREE</div>
-        <div class="card-title">Western Wonderland</div>
-        <div class="card-venue">National Western Center · 4655 Humboldt St, Denver</div>
-        <div class="card-desc">A festive family tradition at the National Western Center with free events, holiday fun, activity stations, and seasonal cheer. Note: closed Dec. 24 &amp; 25; open Dec. 26–27.</div>
-        <a class="card-link" href="https://www.nationalwesterncenter.com" target="_blank" rel="noopener">Details →</a>
+        <div class="card-meta">Fri Jan 1 · 10:00am · FREE to Watch</div>
+        <div class="card-title">CFP Quarterfinals Watch Party</div>
+        <div class="card-venue">Number Thirty Eight, 3560 Navajo St, Denver, CO</div>
+        <div class="card-desc">Watch all three College Football Playoff Quarterfinal games back-to-back — Cotton Bowl, Peach Bowl &amp; Rose Bowl — with fellow fans, cold drinks, and great food. All-day event!</div>
+        <a class="card-link" href="https://jeremykanehomes.com/this-weekend-in-denver" target="_blank">Details →</a>
       </div>
 
     </div><!-- /card-grid -->
 
-
-    <!-- ═══════════════════════════════════════
-         FREE EVENTS
-    ═══════════════════════════════════════ -->
-    <div class="cat-header">✨ Free Events</div>
+    <!-- ===================== CONCERTS ===================== -->
+    <div class="category-header">
+      <h2>🎵 Concerts &amp; Music</h2>
+    </div>
     <div class="card-grid">
 
       <div class="card">
-        <div class="card-meta">Dec 26 &amp; Dec 27 · 7:00–7:15 PM · FREE</div>
-        <div class="card-title">Mile High Holiday Drone Show</div>
-        <div class="card-venue">Downtown Denver · Various Locations</div>
-        <div class="card-desc">Watch the sky light up with a dazzling drone light show over downtown Denver — 15 minutes of holiday magic in the air, completely free for the whole family. Bundle up and look up!</div>
-        <a class="card-link" href="https://www.milehighholidays.com" target="_blank" rel="noopener">Details →</a>
+        <div class="card-meta">Fri Jan 1 · 5:00pm · Ticketed</div>
+        <div class="card-title">Christmas in Color at Red Rocks — Night 1</div>
+        <div class="card-venue">Red Rocks Amphitheatre, Morrison, CO</div>
+        <div class="card-desc">Experience one of Colorado's most magical holiday light shows set against the iconic red sandstone formations. A breathtaking way to ring in the New Year at the world's greatest venue.</div>
+        <a class="card-link" href="https://www.redrocksonline.com" target="_blank">Details &amp; Tickets →</a>
       </div>
 
       <div class="card">
-        <div class="card-meta">Through Dec 31 · FREE</div>
-        <div class="card-title">Larimer Lights</div>
-        <div class="card-venue">Larimer Square · 1400 Larimer St, Denver</div>
-        <div class="card-desc">Stroll Denver's most historic block decked out in festive décor all season long. Enjoy holiday lights, ornament decorating, seasonal treats from local restaurants, and surprise visits from Santa.</div>
-        <a class="card-link" href="https://www.larimersquare.com" target="_blank" rel="noopener">Details →</a>
+        <div class="card-meta">Sat Jan 2 · 5:00pm · Ticketed</div>
+        <div class="card-title">Christmas in Color at Red Rocks — Night 2</div>
+        <div class="card-venue">Red Rocks Amphitheatre, Morrison, CO</div>
+        <div class="card-desc">Final night of Christmas in Color at Red Rocks! Drive or walk through thousands of brilliant lights synchronized to music at one of the most iconic outdoor venues in the world.</div>
+        <a class="card-link" href="https://www.redrocksonline.com" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Fri Jan 1 · 8:00pm · Ticketed · 16+</div>
+        <div class="card-title">Pretty Lights — New Year's Night 2</div>
+        <div class="card-venue">Mission Ballroom, 4242 Wynkoop St, Denver, CO</div>
+        <div class="card-desc">Denver's own electronic music legend Pretty Lights continues his multi-night New Year's run at the Mission Ballroom. Live beats, stunning visuals, and an unforgettable NYD experience.</div>
+        <a class="card-link" href="https://www.missionballroom.com" target="_blank">Details &amp; Tickets →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-meta">Fri Jan 1–Sun Jan 3 · Noon–8pm · FREE</div>
+        <div class="card-title">RiNo New Year's Lights &amp; Makers Market</div>
+        <div class="card-venue">2930 Blake St, RiNo Art District, Denver, CO</div>
+        <div class="card-desc">Head to RiNo all weekend to celebrate the New Year with a curated makers market, local eats, a live DJ, and colorful street art all around. Free to attend — just bring your appetite!</div>
+        <a class="card-link" href="https://jeremykanehomes.com/this-weekend-in-denver" target="_blank">Details →</a>
       </div>
 
     </div><!-- /card-grid -->
 
-
-    <!-- ═══════════════════════════════════════
-         CONCERTS & MUSIC
-    ═══════════════════════════════════════ -->
-    <div class="cat-header">🎵 Concerts &amp; Music</div>
-    <div class="card-grid">
-
-      <div class="card">
-        <div class="card-meta">Sun Dec 27 · 6:00 PM</div>
-        <div class="card-title">CJRO Sunday Sessions: A Very Motown Christmas</div>
-        <div class="card-venue">Dazzle · 1080 14th St, Denver</div>
-        <div class="card-desc">Ring out the holidays with the CJRO Small Band featuring vocalist Tatiana LadyMay Mayfield in a soulful Motown Christmas celebration. An intimate, festive night of live jazz and R&amp;B. Tickets from $21.</div>
-        <a class="card-link" href="https://dazzledenver.com" target="_blank" rel="noopener">Details &amp; Tickets →</a>
-      </div>
-
-      <div class="card">
-        <div class="card-meta">Dec 26 &amp; Dec 27 · 5:00 PM</div>
-        <div class="card-title">Christmas in Color — Red Rocks Light Experience</div>
-        <div class="card-venue">Red Rocks Amphitheatre · Morrison</div>
-        <div class="card-desc">Beyond the lights, Christmas in Color at Red Rocks features holiday music throughout the experience, making it both a visual and musical holiday event. A bucket-list Denver holiday outing.</div>
-        <a class="card-link" href="https://www.redrocksonline.com/events" target="_blank" rel="noopener">Details &amp; Tickets →</a>
-      </div>
-
-    </div><!-- /card-grid -->
+    <div class="bottom-spacer"></div>
 
   </div><!-- /wrap -->
-
-  <div class="bottom-spacer"></div>
-
 </body>
 </html>
 ```
